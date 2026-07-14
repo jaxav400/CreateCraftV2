@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CreateCraft Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>CreateCraft Studio</h1>
+
+<p>Minecraft KubeJS Rezept Generator</p>
+
+
+<h2>Crafting Rezept</h2>
+
+<div id="crafting-grid">
+
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+
+    <div class="slot"></div>
+    <div class="slot"></div>
+    <div class="slot"></div>
+
+</div>
+
+
+<h3>Ergebnis</h3>
+
+<div id="result" class="slot"></div>
+
+
+<label>
+    Anzahl:
+    <input type="number" id="result-count" value="1" min="1">
+</label>
+
+
+<h2>Items</h2>
+
+<div id="custom-item-form">
+    <input type="text" id="custom-id"   placeholder="ID  (z.B. meinmod:mein_block)">
+    <input type="text" id="custom-name" placeholder="Name (z.B. Mein Block)">
+    <button id="add-custom-btn">＋ Hinzufügen</button>
+</div>
+
+<input 
+    type="text" 
+    id="search" 
+    placeholder="Item suchen..."
+>
+
+
+<div id="item-list"></div>
+
+
+<h2>KubeJS Code</h2>
+
+<textarea 
+    id="code-output" 
+    rows="15" 
+    cols="50" 
+    readonly>
+</textarea>
+
+
+<br>
+
+<button onclick="generateCode()">
+    Code erstellen
+</button>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
